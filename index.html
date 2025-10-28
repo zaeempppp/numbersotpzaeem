@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZA3EM 🔥</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@600&display=swap');
+    body {
+      font-family: 'Cairo', sans-serif;
+      background: radial-gradient(circle at top, #0a0a0a, #000);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      color: #d4af37;
+      margin-bottom: 30px;
+      text-shadow: 0 0 15px #d4af37;
+      letter-spacing: 3px;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 20px;
+      width: 100%;
+      max-width: 1000px;
+    }
+
+    .card {
+      background: linear-gradient(145deg, #111, #1b1b1b);
+      border: 1px solid #2a2a2a;
+      border-radius: 18px;
+      box-shadow: 0 0 20px rgba(212, 175, 55, 0.2);
+      padding: 15px;
+      text-align: center;
+      transition: 0.3s;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      background: linear-gradient(145deg, #1b1b1b, #222);
+      box-shadow: 0 0 25px rgba(212, 175, 55, 0.4);
+      transform: translateY(-3px);
+    }
+
+    .number {
+      font-size: 1.2em;
+      margin-bottom: 10px;
+      color: #00aaff;
+      text-shadow: 0 0 8px #00aaff;
+    }
+
+    .copy-btn {
+      background: linear-gradient(45deg, #d4af37, #0077ff);
+      color: #000;
+      border: none;
+      border-radius: 10px;
+      padding: 7px 15px;
+      cursor: pointer;
+      transition: 0.3s;
+      font-weight: bold;
+    }
+
+    .copy-btn:hover {
+      background: linear-gradient(45deg, #0077ff, #d4af37);
+      color: #fff;
+    }
+
+    .empty {
+      color: #555;
+      font-size: 1.1em;
+      grid-column: 1 / -1;
+      text-align: center;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+   
+   <h1>OTP ZAEEM</h1>
+
+  <div class="container">
+    <p class="empty">غير متوفر ارقام الان</p>
+  </div>
+
+  <script>
+    // لما تضيف أرقام بعدين، تقدر تستخدم الكود ده كمثال:
+    /*
+    const numbers = ["201124329498", "201121056708"];
+    const container = document.querySelector('.container');
+    container.innerHTML = '';
+
+    numbers.forEach(num => {
+      const card = document.createElement('div');
+      card.className = 'card';
+      card.innerHTML = `
+        <div class="number">${num}</div>
+        <button class="copy-btn" onclick="copyNumber('${num}')">📋 نسخ</button>
+      `;
+      container.appendChild(card);
+    });
+    */
+
+    function copyNumber(number) {
+      navigator.clipboard.writeText(number);
+      alert("✅ تم نسخ الرقم: " + number);
+    }
+  </script>
+</body>
+</html>
